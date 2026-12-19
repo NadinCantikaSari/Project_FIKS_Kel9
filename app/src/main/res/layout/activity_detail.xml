@@ -12,7 +12,8 @@
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbarDetail"
         android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
+        android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
         android:background="@color/purple_primary"
         app:navigationIcon="@drawable/ic_arrow_back"
         app:title="Detail Fasilitas"
@@ -20,6 +21,7 @@
         app:titleTextColor="@color/white" />
 
     <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollDetail"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"

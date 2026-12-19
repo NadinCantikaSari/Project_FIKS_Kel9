@@ -39,6 +39,10 @@
             android:name=".ui.facility.FacilityTabsActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.fasilitasonline.FasilitasFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
