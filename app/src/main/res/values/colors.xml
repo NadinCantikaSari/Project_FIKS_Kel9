@@ -1,9 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color><color name="white">#FFFFFFFF</color>
-    <color name="biru">#03A9F4</color><color name="btn_login">#A020F0</color>
-    <color name="purple_primary">#A020F0</color><color name="purple_dark">#7B16B8</color>
-    <color name="purple_soft">#EBCFFF</color><color name="purple_light">#EBCFFF</color>
-    <color name="bg_lavender">#FFFFFF</color><color name="text_purple">#25212B</color>
-    <color name="text_muted">#756B78</color><color name="surface_lilac">#F7F0FA</color>
-    <color name="nav_item_color">#A020F0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="biru">#03A9F4</color>
+
+    <!-- Clean UI Material 3 Palette -->
+    <color name="purple_primary">#6A1B9A</color>
+    <color name="purple_dark">#4A148C</color>
+    <color name="purple_accent">#7B1FA2</color>
+    <color name="purple_soft">#F3E5F5</color>
+    <color name="purple_light">#EDE7F6</color>
+    <color name="btn_login">#6A1B9A</color>
+
+    <color name="bg_lavender">#F8F9FA</color>
+    <color name="surface_lilac">#F3E5F5</color>
+    <color name="card_stroke">#EEEEEE</color>
+    <color name="divider_gray">#E0E0E0</color>
+
+    <color name="text_purple">#1F2937</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="nav_item_color">#6A1B9A</color>
 </resources>

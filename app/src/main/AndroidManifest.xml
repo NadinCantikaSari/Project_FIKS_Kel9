@@ -11,22 +11,23 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Pertemuan3_tia">
         <activity
-            android:name=".WebViewActivity"
+            android:name=".ui.facility.WebViewActivity"
             android:exported="false" />
         <activity
-            android:name=".TutorialMessageActivity"
+            android:name=".ui.tutorial.TutorialMessageActivity"
             android:exported="false" />
         <activity
-            android:name=".DetailActivity"
+            android:name=".ui.facility.DetailActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.main.MainActivity"
             android:exported="false" />
         <activity
-            android:name=".LoginActivity"
-            android:exported="false" />
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".SplashScreenActivity"
+            android:name=".ui.auth.SplashScreenActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -35,7 +36,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".facilitytabs.FacilityTabsActivity"
+            android:name=".ui.facility.FacilityTabsActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

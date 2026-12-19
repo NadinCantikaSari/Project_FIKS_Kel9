@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:id="@+id/action_search" android:title="Cari" android:icon="@android:drawable/ic_menu_search" app:showAsAction="ifRoom" />
-    <item android:id="@+id/action_tutorial" android:title="Tutorial" android:icon="@android:drawable/ic_menu_info_details" app:showAsAction="ifRoom" />
-    <item android:id="@+id/action_settings" android:title="Tentang" app:showAsAction="never" />
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="Cari"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_tutorial"
+        android:icon="@drawable/ic_info"
+        android:title="Tutorial"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="Tentang"
+        app:showAsAction="never" />
 </menu>
